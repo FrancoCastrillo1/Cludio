@@ -1,0 +1,33 @@
+# Asistente de voz con Claude — dependencias
+# Instalá con: pip install -r requirements.txt
+
+anthropic>=0.25.0
+openai-whisper>=20231117
+pyaudio>=0.2.14
+pyttsx3>=2.90
+pvporcupine>=3.0.0
+
+# Notas de instalación:
+# ─────────────────────────────────────────────────────────────────────────────
+#
+# Windows:
+#   PyAudio puede requerir el binario precompilado:
+#   pip install pipwin
+#   pipwin install pyaudio
+#
+# macOS:
+#   brew install portaudio
+#   pip install pyaudio
+#
+# Linux (Debian/Ubuntu):
+#   sudo apt install portaudio19-dev python3-pyaudio
+#   pip install pyaudio
+#
+# Whisper necesita ffmpeg:
+#   Windows: descargar de https://ffmpeg.org/download.html y agregar al PATH
+#   macOS:   brew install ffmpeg
+#   Linux:   sudo apt install ffmpeg
+#
+# Para wake word gratuita, registrarse en:
+#   https://console.picovoice.ai/
+# y exportar la clave como variable de entorno PORCUPINE_KEY
